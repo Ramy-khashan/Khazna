@@ -1,0 +1,40 @@
+===== App name (max 30 chars) =====
+Khazna: Expenses & Savings
+
+===== Short description (max 80 chars) =====
+Track expenses, reach savings goals and see clear stats, fully private.
+
+===== Full description (max 4000 chars) =====
+Khazna is a personal money app that keeps things simple and private: log your expenses, set savings goals, and see clear statistics every month.
+
+◆ Expenses
+• Log an expense in seconds: amount, category, date and a note.
+• Snap a photo of the receipt or attach an image or PDF.
+• Create your own categories with any icon and color.
+• Search and filter by month and category.
+
+◆ Savings
+• Create savings goals with a target amount and a deadline.
+• Record deposits and withdrawals and track your progress.
+• Khazna tells you how much to save each month to hit your goal on time.
+
+◆ Statistics
+• Monthly summary: total spent, daily average, transactions and amount saved.
+• Spending breakdown by category.
+• 6-month spending chart and savings balance chart.
+• Add your salary if you like (optional) to see your spending and saving rates.
+
+◆ Privacy first
+• Lock the app with fingerprint, face unlock or your device passcode.
+• Hide-amounts mode for when someone is looking.
+• Screenshots are blocked and the app is hidden in the recent-apps view.
+• Your data is protected on the server so only you can access it.
+• No ads. No tracking.
+• Delete your account and all your data permanently from inside the app, anytime.
+
+◆ Also
+• Arabic and English.
+• Light and dark themes.
+• Works on phones, tablets and in landscape.
+
+Khazna is not a bank and never connects to your bank accounts. You record your own expenses, and your data stays yours.

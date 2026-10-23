@@ -1,0 +1,15 @@
+===== Play Console → App content → App access =====
+Choice: All or some functionality in my app is restricted
+→ Add instructions
+
+Instruction name:
+Login
+
+Username / email:
+ramy.s.khashan@gmail.com
+
+Password:
+<the account's password>
+
+Any other information required to access your app:
+Sign in with the account above. App lock is turned off for this account.

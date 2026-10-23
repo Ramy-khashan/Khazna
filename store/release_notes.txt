@@ -1,0 +1,18 @@
+===== Release name =====
+1.0.0 (1)
+
+===== Release notes (paste as-is in Play Console, max 500 chars per language) =====
+<ar>
+أول إصدار من خزنة:
+• سجّل مصروفاتك وأرفق صور الفواتير.
+• أهداف ادخار مع متابعة التقدم.
+• إحصائيات شهرية ورسوم بيانية.
+• قفل بالبصمة ووضع إخفاء المبالغ.
+</ar>
+<en-US>
+First release of Khazna:
+• Log expenses and attach receipt photos.
+• Savings goals with progress tracking.
+• Monthly statistics and charts.
+• Fingerprint lock and hide-amounts mode.
+</en-US>
