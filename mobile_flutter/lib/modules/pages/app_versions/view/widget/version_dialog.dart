@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:phosphor_flutter/phosphor_flutter.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
@@ -33,12 +34,12 @@ Future<void> showVersionDialog(BuildContext context) async {
                   ButtonSegment(
                     value: 'android',
                     label: Text('Android'),
-                    icon: Icon(Icons.android),
+                    icon: Icon(PhosphorIconsRegular.androidLogo),
                   ),
                   ButtonSegment(
                     value: 'ios',
                     label: Text('iOS'),
-                    icon: Icon(Icons.apple),
+                    icon: Icon(PhosphorIconsRegular.appleLogo),
                   ),
                 ],
                 selected: {platform},

@@ -54,6 +54,9 @@ dependencies:
   easy_localization: ^3.0.8
   shared_preferences: ^2.5.6
   flutter_screenutil: ^5.9.3
+  # Vendored: the pub.dev release does not build on Flutter 3.44 (IconData is final).
+  phosphor_flutter:
+    path: packages/phosphor_flutter
 
 dev_dependencies:
   flutter_test:

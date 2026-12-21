@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:phosphor_flutter/phosphor_flutter.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../config/app_controller/app_controller_bloc.dart';
@@ -19,7 +20,7 @@ class SecurityCard extends StatelessWidget {
       child: Column(
         children: [
           SwitchListTile(
-            secondary: const Icon(Icons.fingerprint),
+            secondary: const Icon(PhosphorIconsRegular.fingerprint),
             title: Text(AppStrings.appLock.trans),
             subtitle: Text(AppStrings.appLockSubtitle.trans),
             value: state.appLock,
@@ -34,7 +35,7 @@ class SecurityCard extends StatelessWidget {
           ),
           const Divider(height: 1),
           SwitchListTile(
-            secondary: const Icon(Icons.visibility_off_outlined),
+            secondary: const Icon(PhosphorIconsRegular.eyeSlash),
             title: Text(AppStrings.hideAmounts.trans),
             subtitle: Text(AppStrings.hideAmountsSubtitle.trans),
             value: state.hideAmounts,

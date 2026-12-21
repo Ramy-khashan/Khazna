@@ -31,6 +31,11 @@ class ResponsiveSplitView extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final bool isTablet = context.isLandscape;
+    // Keep the last item clear of the floating glass tab bar / home indicator.
+    final resolved = this.padding.resolve(Directionality.of(context));
+    final padding = resolved.copyWith(
+      bottom: resolved.bottom + MediaQuery.paddingOf(context).bottom,
+    );
     return IsScrollableWidget(
       isScroll: !isTablet,
       padding: padding,

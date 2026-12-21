@@ -1,24 +1,26 @@
 import 'package:flutter/material.dart';
+import 'package:phosphor_flutter/phosphor_flutter.dart';
 
 const categoryIcons = <String, IconData>{
-  'restaurant': Icons.restaurant,
-  'directions_car': Icons.directions_car,
-  'receipt_long': Icons.receipt_long,
-  'shopping_bag': Icons.shopping_bag,
-  'favorite': Icons.favorite,
-  'movie': Icons.movie,
-  'home': Icons.home,
-  'school': Icons.school,
-  'phone': Icons.phone_iphone,
-  'coffee': Icons.local_cafe,
-  'gift': Icons.card_giftcard,
-  'fitness': Icons.fitness_center,
-  'pets': Icons.pets,
-  'flight': Icons.flight,
-  'category': Icons.category,
+  'restaurant': PhosphorIconsFill.forkKnife,
+  'directions_car': PhosphorIconsFill.car,
+  'receipt_long': PhosphorIconsFill.receipt,
+  'shopping_bag': PhosphorIconsFill.shoppingBag,
+  'favorite': PhosphorIconsFill.heart,
+  'movie': PhosphorIconsFill.filmSlate,
+  'home': PhosphorIconsFill.house,
+  'school': PhosphorIconsFill.graduationCap,
+  'phone': PhosphorIconsFill.deviceMobile,
+  'coffee': PhosphorIconsFill.coffee,
+  'gift': PhosphorIconsFill.gift,
+  'fitness': PhosphorIconsFill.barbell,
+  'pets': PhosphorIconsFill.pawPrint,
+  'flight': PhosphorIconsFill.airplane,
+  'category': PhosphorIconsFill.squaresFour,
 };
 
-IconData iconFor(String name) => categoryIcons[name] ?? Icons.category;
+IconData iconFor(String name) =>
+    categoryIcons[name] ?? PhosphorIconsFill.squaresFour;
 
 Color hexColor(String hex) =>
     Color(int.parse(hex.replaceFirst('#', ''), radix: 16) | 0xFF000000);

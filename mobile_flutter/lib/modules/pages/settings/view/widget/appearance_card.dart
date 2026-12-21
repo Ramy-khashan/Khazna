@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:phosphor_flutter/phosphor_flutter.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../config/app_controller/app_controller_bloc.dart';
@@ -25,17 +26,17 @@ class AppearanceCard extends StatelessWidget {
             segments: [
               ButtonSegment(
                 value: ThemeMode.system,
-                icon: const Icon(Icons.brightness_auto),
+                icon: const Icon(PhosphorIconsRegular.circleHalf),
                 label: Text(AppStrings.themeSystem.trans),
               ),
               ButtonSegment(
                 value: ThemeMode.light,
-                icon: const Icon(Icons.light_mode),
+                icon: const Icon(PhosphorIconsRegular.sun),
                 label: Text(AppStrings.themeLight.trans),
               ),
               ButtonSegment(
                 value: ThemeMode.dark,
-                icon: const Icon(Icons.dark_mode),
+                icon: const Icon(PhosphorIconsRegular.moon),
                 label: Text(AppStrings.themeDark.trans),
               ),
             ],

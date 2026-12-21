@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:phosphor_flutter/phosphor_flutter.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../core/components/amount_text.dart';
@@ -22,7 +23,7 @@ class SalaryCard extends StatelessWidget {
       child: Column(
         children: [
           SwitchListTile(
-            secondary: const Icon(Icons.payments_outlined),
+            secondary: const Icon(PhosphorIconsRegular.money),
             title: Text(AppStrings.useSalary.trans),
             subtitle: Text(AppStrings.useSalarySubtitle.trans),
             value: profile.salaryEnabled,
@@ -31,7 +32,7 @@ class SalaryCard extends StatelessWidget {
           if (profile.salaryEnabled) ...[
             const Divider(height: 1),
             ListTile(
-              leading: const Icon(Icons.edit_note),
+              leading: const Icon(PhosphorIconsRegular.notePencil),
               title: Text(AppStrings.monthlySalary.trans),
               trailing: profile.monthlySalary == null
                   ? Text(

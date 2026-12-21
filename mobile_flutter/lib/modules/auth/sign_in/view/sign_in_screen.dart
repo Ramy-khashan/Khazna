@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:phosphor_flutter/phosphor_flutter.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../config/router/app_router_key.dart';
@@ -37,7 +38,7 @@ class SignInScreen extends StatelessWidget {
                 AppTextField(
                   controller: bloc.emailController,
                   label: AppStrings.email.trans,
-                  prefixIcon: Icons.email_outlined,
+                  prefixIcon: PhosphorIconsRegular.envelopeSimple,
                   keyboardType: TextInputType.emailAddress,
                   autofillHints: const [AutofillHints.email],
                   ltr: true,
@@ -46,13 +47,13 @@ class SignInScreen extends StatelessWidget {
                 AppTextField(
                   controller: bloc.passwordController,
                   label: AppStrings.password.trans,
-                  prefixIcon: Icons.lock_outline,
+                  prefixIcon: PhosphorIconsRegular.lock,
                   obscureText: state.obscure,
                   ltr: true,
                   autofillHints: const [AutofillHints.password],
                   suffixIcon: state.obscure
-                      ? Icons.visibility
-                      : Icons.visibility_off,
+                      ? PhosphorIconsRegular.eye
+                      : PhosphorIconsRegular.eyeSlash,
                   suffixTooltip: state.obscure
                       ? AppStrings.showPassword.trans
                       : AppStrings.hidePassword.trans,
@@ -73,7 +74,7 @@ class SignInScreen extends StatelessWidget {
                 if (state.needsConfirmation)
                   OutlinedButton.icon(
                     onPressed: () => bloc.add(const SignInResendRequested()),
-                    icon: const Icon(Icons.mark_email_unread_outlined),
+                    icon: const Icon(PhosphorIconsRegular.envelopeOpen),
                     label: Text(AppStrings.resend.trans),
                   ),
                 const SizedBox(height: 16),

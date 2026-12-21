@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:phosphor_flutter/phosphor_flutter.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../core/components/confirm_dialog.dart';
@@ -44,7 +45,7 @@ class CategoriesCard extends StatelessWidget {
                   ),
                   trailing: IconButton(
                     tooltip: AppStrings.delete.trans,
-                    icon: const Icon(Icons.close, size: 18),
+                    icon: const Icon(PhosphorIconsRegular.x, size: 18),
                     onPressed: () async {
                       final ok = await confirmDelete(
                         context,
@@ -58,7 +59,10 @@ class CategoriesCard extends StatelessWidget {
                   ),
                 ),
               ListTile(
-                leading: const Icon(Icons.add, color: AppColors.secondary),
+                leading: const Icon(
+                  PhosphorIconsRegular.plus,
+                  color: AppColors.secondary,
+                ),
                 title: Text(
                   AppStrings.newCategory.trans,
                   style: const TextStyle(color: AppColors.secondary),

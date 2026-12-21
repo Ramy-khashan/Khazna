@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:phosphor_flutter/phosphor_flutter.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../core/components/section_card.dart';
@@ -20,14 +21,14 @@ class AccountCard extends StatelessWidget {
       child: Column(
         children: [
           ListTile(
-            leading: const Icon(Icons.person_outline),
+            leading: const Icon(PhosphorIconsRegular.user),
             title: Text(
               state.displayName.isNotEmpty
                   ? state.displayName
                   : AppStrings.fullName.trans,
             ),
             subtitle: Text(state.email, textDirection: TextDirection.ltr),
-            trailing: const Icon(Icons.edit, size: 18),
+            trailing: const Icon(PhosphorIconsRegular.pencilSimple, size: 18),
             onTap: () async {
               final name = await showNameDialog(context, state.displayName);
               if (name != null) bloc.add(SettingsNameChanged(name));
@@ -35,7 +36,7 @@ class AccountCard extends StatelessWidget {
           ),
           const Divider(height: 1),
           ListTile(
-            leading: const Icon(Icons.currency_exchange),
+            leading: const Icon(PhosphorIconsRegular.coins),
             title: Text(AppStrings.currency.trans),
             trailing: DropdownButton<String>(
               value: state.currency,
@@ -51,9 +52,9 @@ class AccountCard extends StatelessWidget {
           ),
           const Divider(height: 1),
           ListTile(
-            leading: const Icon(Icons.key_outlined),
+            leading: const Icon(PhosphorIconsRegular.key),
             title: Text(AppStrings.changePassword.trans),
-            trailing: const Icon(Icons.chevron_right),
+            trailing: const Icon(PhosphorIconsRegular.caretRight),
             onTap: () async {
               final password = await showChangePasswordDialog(context);
               if (password != null) {

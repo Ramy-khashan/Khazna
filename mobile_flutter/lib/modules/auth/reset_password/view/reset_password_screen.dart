@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:phosphor_flutter/phosphor_flutter.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../core/components/app_button.dart';
@@ -42,14 +43,14 @@ class ResetPasswordScreen extends StatelessWidget {
             body: AuthLayout(
               formKey: bloc.formKey,
               header: const AuthHeader(
-                icon: Icons.key_rounded,
+                icon: PhosphorIconsRegular.key,
                 subtitle: AppStrings.setNewPassword,
               ),
               children: [
                 AppTextField(
                   controller: bloc.passwordController,
                   label: AppStrings.newPassword.trans,
-                  prefixIcon: Icons.lock_outline,
+                  prefixIcon: PhosphorIconsRegular.lock,
                   obscureText: true,
                   autofocus: true,
                   ltr: true,
@@ -59,7 +60,7 @@ class ResetPasswordScreen extends StatelessWidget {
                 AppTextField(
                   controller: bloc.confirmController,
                   label: AppStrings.confirmPassword.trans,
-                  prefixIcon: Icons.lock_outline,
+                  prefixIcon: PhosphorIconsRegular.lock,
                   obscureText: true,
                   ltr: true,
                   validator: (v) =>

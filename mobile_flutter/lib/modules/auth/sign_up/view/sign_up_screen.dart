@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:phosphor_flutter/phosphor_flutter.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../core/components/app_button.dart';
@@ -40,7 +41,7 @@ class SignUpScreen extends StatelessWidget {
                 AppTextField(
                   controller: bloc.nameController,
                   label: AppStrings.fullName.trans,
-                  prefixIcon: Icons.person_outline,
+                  prefixIcon: PhosphorIconsRegular.user,
                   maxLength: 80,
                   textCapitalization: TextCapitalization.words,
                   autofillHints: const [AutofillHints.name],
@@ -50,7 +51,7 @@ class SignUpScreen extends StatelessWidget {
                 AppTextField(
                   controller: bloc.emailController,
                   label: AppStrings.email.trans,
-                  prefixIcon: Icons.email_outlined,
+                  prefixIcon: PhosphorIconsRegular.envelopeSimple,
                   keyboardType: TextInputType.emailAddress,
                   autofillHints: const [AutofillHints.email],
                   textInputAction: TextInputAction.next,
@@ -60,14 +61,14 @@ class SignUpScreen extends StatelessWidget {
                 AppTextField(
                   controller: bloc.passwordController,
                   label: AppStrings.password.trans,
-                  prefixIcon: Icons.lock_outline,
+                  prefixIcon: PhosphorIconsRegular.lock,
                   obscureText: state.obscure,
                   ltr: true,
                   autofillHints: const [AutofillHints.newPassword],
                   textInputAction: TextInputAction.next,
                   suffixIcon: state.obscure
-                      ? Icons.visibility
-                      : Icons.visibility_off,
+                      ? PhosphorIconsRegular.eye
+                      : PhosphorIconsRegular.eyeSlash,
                   suffixTooltip: state.obscure
                       ? AppStrings.showPassword.trans
                       : AppStrings.hidePassword.trans,
@@ -77,14 +78,14 @@ class SignUpScreen extends StatelessWidget {
                 AppTextField(
                   controller: bloc.confirmController,
                   label: AppStrings.confirmPassword.trans,
-                  prefixIcon: Icons.lock_outline,
+                  prefixIcon: PhosphorIconsRegular.lock,
                   obscureText: state.confirmObscure,
                   ltr: true,
                   autofillHints: const [AutofillHints.newPassword],
                   textInputAction: TextInputAction.done,
                   suffixIcon: state.confirmObscure
-                      ? Icons.visibility
-                      : Icons.visibility_off,
+                      ? PhosphorIconsRegular.eye
+                      : PhosphorIconsRegular.eyeSlash,
                   suffixTooltip: state.confirmObscure
                       ? AppStrings.showPassword.trans
                       : AppStrings.hidePassword.trans,

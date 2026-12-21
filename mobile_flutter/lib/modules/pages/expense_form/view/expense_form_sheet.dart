@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:phosphor_flutter/phosphor_flutter.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../config/router/app_router_key.dart';
@@ -88,7 +89,7 @@ class ExpenseFormSheet extends StatelessWidget {
                           tooltip: AppStrings.delete.trans,
                           onPressed: busy ? null : () => _delete(context),
                           icon: const Icon(
-                            Icons.delete_outline,
+                            PhosphorIconsRegular.trash,
                             color: AppColors.danger,
                           ),
                         ),
@@ -154,7 +155,7 @@ class ExpenseFormSheet extends StatelessWidget {
                             );
                             if (d != null) bloc.add(ExpenseFormDateChanged(d));
                           },
-                          icon: const Icon(Icons.event),
+                          icon: const Icon(PhosphorIconsRegular.calendarBlank),
                           label: Text(fullDate(context, state.date)),
                         ),
                       ),
@@ -166,7 +167,9 @@ class ExpenseFormSheet extends StatelessWidget {
                                     bloc.add(const ExpenseFormReceiptRemoved())
                               : () => showReceiptSourceSheet(context, bloc),
                           icon: Icon(
-                            state.hasReceipt ? Icons.close : Icons.attach_file,
+                            state.hasReceipt
+                                ? PhosphorIconsRegular.x
+                                : PhosphorIconsRegular.paperclip,
                           ),
                           label: Text(
                             state.hasReceipt
@@ -194,7 +197,7 @@ class ExpenseFormSheet extends StatelessWidget {
                           AppRouterKeys.receipt,
                           queryParameters: {'path': state.existingReceipt!},
                         ),
-                        icon: const Icon(Icons.receipt_long),
+                        icon: const Icon(PhosphorIconsRegular.receipt),
                         label: Text(AppStrings.viewReceipt.trans),
                       ),
                     ),

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:phosphor_flutter/phosphor_flutter.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../core/constants/app_strings.dart';
@@ -61,7 +62,7 @@ Future<void> showGoalDialog(BuildContext context, {SavingsGoal? goal}) async {
                       );
                       if (d != null) setDialog(() => deadline = d);
                     },
-                    icon: const Icon(Icons.event),
+                    icon: const Icon(PhosphorIconsRegular.calendarBlank),
                     label: Text(
                       deadline == null
                           ? AppStrings.deadlineOptional.trans
@@ -73,7 +74,7 @@ Future<void> showGoalDialog(BuildContext context, {SavingsGoal? goal}) async {
                   IconButton(
                     tooltip: AppStrings.clear.trans,
                     onPressed: () => setDialog(() => deadline = null),
-                    icon: const Icon(Icons.close),
+                    icon: const Icon(PhosphorIconsRegular.x),
                   ),
               ],
             ),

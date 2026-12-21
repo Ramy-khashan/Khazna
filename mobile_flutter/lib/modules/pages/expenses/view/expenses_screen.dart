@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:phosphor_flutter/phosphor_flutter.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../core/components/amount_text.dart';
@@ -52,7 +53,11 @@ class ExpensesScreen extends StatelessWidget {
                     ? AppStrings.close.trans
                     : AppStrings.search.trans,
                 onPressed: () => bloc.add(const ExpensesSearchToggled()),
-                icon: Icon(state.searching ? Icons.close : Icons.search),
+                icon: Icon(
+                  state.searching
+                      ? PhosphorIconsRegular.x
+                      : PhosphorIconsRegular.magnifyingGlass,
+                ),
               ),
             ],
           ),
@@ -61,7 +66,7 @@ class ExpensesScreen extends StatelessWidget {
             heroTag: null,
             tooltip: AppStrings.newExpense.trans,
             onPressed: () => showExpenseFormSheet(context),
-            child: const Icon(Icons.add),
+            child: const Icon(PhosphorIconsRegular.plus),
           ),
           body: ResponsiveRowColumn(
             isTablet: isTablet,
@@ -124,7 +129,9 @@ class ExpensesScreen extends StatelessWidget {
                           onRefresh: () async =>
                               bloc.add(const ExpensesRefreshed()),
                           child: ListView.separated(
-                            padding: const EdgeInsets.only(bottom: 96),
+                            padding: EdgeInsets.only(
+                              bottom: 96 + MediaQuery.paddingOf(context).bottom,
+                            ),
                             itemCount: visible.length,
                             separatorBuilder: (_, _) =>
                                 const Divider(height: 1, indent: 72),

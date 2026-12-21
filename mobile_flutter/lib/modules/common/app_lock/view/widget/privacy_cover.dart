@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:phosphor_flutter/phosphor_flutter.dart';
 
 import '../../../../../core/constants/app_colors.dart';
 
@@ -10,7 +11,11 @@ class PrivacyCover extends StatelessWidget {
     return const ColoredBox(
       color: AppColors.primary,
       child: Center(
-        child: Icon(Icons.shield_rounded, size: 72, color: Colors.white),
+        child: Icon(
+          PhosphorIconsRegular.shieldCheck,
+          size: 72,
+          color: Colors.white,
+        ),
       ),
     );
   }

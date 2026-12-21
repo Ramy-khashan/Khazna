@@ -1,4 +1,5 @@
 import 'dart:io';
+import 'package:phosphor_flutter/phosphor_flutter.dart';
 
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
@@ -28,7 +29,7 @@ class ForceUpdateScreen extends StatelessWidget {
         ),
         body: AuthLayout(
           header: const AuthHeader(
-            icon: Icons.system_update_rounded,
+            icon: PhosphorIconsRegular.arrowCircleUp,
             subtitle: AppStrings.updateRequired,
           ),
           children: [

@@ -1,4 +1,5 @@
 import 'package:file_picker/file_picker.dart';
+import 'package:phosphor_flutter/phosphor_flutter.dart';
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 
@@ -38,7 +39,7 @@ void showReceiptSourceSheet(BuildContext context, ExpenseFormBloc bloc) {
         mainAxisSize: MainAxisSize.min,
         children: [
           ListTile(
-            leading: const Icon(Icons.photo_camera),
+            leading: const Icon(PhosphorIconsRegular.camera),
             title: Text(AppStrings.takePhoto.trans),
             onTap: () {
               Navigator.pop(c);
@@ -46,7 +47,7 @@ void showReceiptSourceSheet(BuildContext context, ExpenseFormBloc bloc) {
             },
           ),
           ListTile(
-            leading: const Icon(Icons.photo_library),
+            leading: const Icon(PhosphorIconsRegular.images),
             title: Text(AppStrings.fromGallery.trans),
             onTap: () {
               Navigator.pop(c);
@@ -54,7 +55,7 @@ void showReceiptSourceSheet(BuildContext context, ExpenseFormBloc bloc) {
             },
           ),
           ListTile(
-            leading: const Icon(Icons.picture_as_pdf),
+            leading: const Icon(PhosphorIconsRegular.filePdf),
             title: Text(AppStrings.pdfFile.trans),
             onTap: () {
               Navigator.pop(c);

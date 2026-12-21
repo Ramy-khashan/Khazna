@@ -11,12 +11,14 @@ import '../controller/navbar_bloc.dart';
 import 'widget/khazna_bottom_nav.dart';
 import 'widget/khazna_nav_rail.dart';
 
+/// Five tabs: a glass bottom bar on phones in portrait, a side rail on tablets
+/// and in landscape. Content scrolls under the glass so the blur shows through.
 class NavbarScreen extends StatelessWidget {
   const NavbarScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
-    final bool isTablet = context.useNavRail;
+    final bool rail = context.useNavRail;
     return BlocBuilder<NavbarBloc, NavbarState>(
       builder: (context, state) {
         final pages = IndexedStack(
@@ -30,16 +32,30 @@ class NavbarScreen extends StatelessWidget {
           ],
         );
         return Scaffold(
-          body: isTablet
+          extendBody: true,
+          body: rail
               ? Row(
                   children: [
                     const KhaznaNavRail(),
-                    const VerticalDivider(width: 1),
                     Expanded(child: pages),
                   ],
                 )
-              : pages,
-          bottomNavigationBar: isTablet ? null : const KhaznaBottomNav(),
+              // extendBody reports the bar's height as bottom padding; mirror it
+              // into viewPadding so each tab's FAB also sits above the bar.
+              : Builder(
+                  builder: (context) {
+                    final mq = MediaQuery.of(context);
+                    return MediaQuery(
+                      data: mq.copyWith(
+                        viewPadding: mq.viewPadding.copyWith(
+                          bottom: mq.padding.bottom,
+                        ),
+                      ),
+                      child: pages,
+                    );
+                  },
+                ),
+          bottomNavigationBar: rail ? null : const KhaznaBottomNav(),
         );
       },
     );

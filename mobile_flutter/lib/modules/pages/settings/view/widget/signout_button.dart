@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:phosphor_flutter/phosphor_flutter.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../config/app_controller/app_controller_bloc.dart';
@@ -24,7 +25,7 @@ class SignOutButtons extends StatelessWidget {
             minimumSize: const Size.fromHeight(48),
           ),
           onPressed: () => bloc.add(const SettingsSignedOut()),
-          icon: const Icon(Icons.logout),
+          icon: const Icon(PhosphorIconsRegular.signOut),
           label: Text(AppStrings.signOut.trans),
         ),
         const SizedBox(height: 8),
@@ -37,7 +38,10 @@ class SignOutButtons extends StatelessWidget {
             );
             if (ok) bloc.add(const SettingsSignedOut(everywhere: true));
           },
-          icon: const Icon(Icons.devices, color: AppColors.danger),
+          icon: const Icon(
+            PhosphorIconsRegular.devices,
+            color: AppColors.danger,
+          ),
           label: Text(
             AppStrings.signOutEverywhere.trans,
             style: const TextStyle(color: AppColors.danger),
@@ -54,7 +58,10 @@ class SignOutButtons extends StatelessWidget {
             }
             bloc.add(const SettingsAccountDeleted());
           },
-          icon: const Icon(Icons.delete_forever, color: AppColors.danger),
+          icon: const Icon(
+            PhosphorIconsRegular.trashSimple,
+            color: AppColors.danger,
+          ),
           label: Text(
             AppStrings.deleteAccount.trans,
             style: const TextStyle(color: AppColors.danger),

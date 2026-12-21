@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:phosphor_flutter/phosphor_flutter.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../core/components/amount_text.dart';
@@ -19,7 +20,7 @@ class EntryTile extends StatelessWidget {
     final deposit = entry.amount > 0;
     return ListTile(
       leading: Icon(
-        deposit ? Icons.arrow_downward : Icons.arrow_upward,
+        deposit ? PhosphorIconsRegular.arrowDown : PhosphorIconsRegular.arrowUp,
         color: deposit ? AppColors.success : AppColors.danger,
       ),
       title: AmountText(entry.amount.abs()),
@@ -31,7 +32,7 @@ class EntryTile extends StatelessWidget {
       ),
       trailing: IconButton(
         tooltip: AppStrings.delete.trans,
-        icon: const Icon(Icons.delete_outline, size: 20),
+        icon: const Icon(PhosphorIconsRegular.trash, size: 20),
         onPressed: () async {
           final bloc = context.read<GoalDetailsBloc>();
           final ok = await confirmDelete(

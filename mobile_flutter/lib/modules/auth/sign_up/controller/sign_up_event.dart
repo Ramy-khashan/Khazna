@@ -8,7 +8,9 @@ sealed class SignUpEvent extends Equatable {
 
 final class SignUpObscureToggled extends SignUpEvent {
   const SignUpObscureToggled();
-}final class SignUpObscureConfirmToggled extends SignUpEvent {
+}
+
+final class SignUpObscureConfirmToggled extends SignUpEvent {
   const SignUpObscureConfirmToggled();
 }
 

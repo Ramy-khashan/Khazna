@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:phosphor_flutter/phosphor_flutter.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../core/components/confirm_dialog.dart';
@@ -54,12 +55,15 @@ class GoalDetailsScreen extends StatelessWidget {
             actions: [
               IconButton(
                 tooltip: AppStrings.editGoal.trans,
-                icon: const Icon(Icons.edit_outlined),
+                icon: const Icon(PhosphorIconsRegular.pencilSimple),
                 onPressed: () => showGoalDialog(context, goal: goal),
               ),
               IconButton(
                 tooltip: AppStrings.deleteGoal.trans,
-                icon: const Icon(Icons.delete_outline, color: AppColors.danger),
+                icon: const Icon(
+                  PhosphorIconsRegular.trash,
+                  color: AppColors.danger,
+                ),
                 onPressed: () async {
                   final ok = await confirmDelete(
                     context,
@@ -97,7 +101,7 @@ class GoalDetailsScreen extends StatelessWidget {
                             ),
                             onPressed: () =>
                                 showEntryDialog(context, goal, deposit: true),
-                            icon: const Icon(Icons.add),
+                            icon: const Icon(PhosphorIconsRegular.plus),
                             label: Text(AppStrings.deposit.trans),
                           ),
                         ),
@@ -110,7 +114,7 @@ class GoalDetailsScreen extends StatelessWidget {
                             ),
                             onPressed: () =>
                                 showEntryDialog(context, goal, deposit: false),
-                            icon: const Icon(Icons.remove),
+                            icon: const Icon(PhosphorIconsRegular.minus),
                             label: Text(AppStrings.withdraw.trans),
                           ),
                         ),

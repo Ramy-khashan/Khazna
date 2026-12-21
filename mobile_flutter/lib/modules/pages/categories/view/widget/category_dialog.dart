@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:phosphor_flutter/phosphor_flutter.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../core/constants/app_constant.dart';
@@ -52,7 +53,7 @@ Future<void> showCategoryDialog(
                         backgroundColor: categoryColor(d, hex),
                         child: color == hex
                             ? const Icon(
-                                Icons.check,
+                                PhosphorIconsRegular.check,
                                 size: 16,
                                 color: Colors.white,
                               )

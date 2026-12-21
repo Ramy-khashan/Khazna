@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:phosphor_flutter/phosphor_flutter.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../config/router/app_router_key.dart';
@@ -45,7 +46,10 @@ class ExpenseTile extends StatelessWidget {
           if (expense.receiptPath != null)
             IconButton(
               tooltip: AppStrings.receipt.trans,
-              icon: const Icon(Icons.attach_file, color: AppColors.secondary),
+              icon: const Icon(
+                PhosphorIconsRegular.paperclip,
+                color: AppColors.secondary,
+              ),
               onPressed: () => RouterHandler.navigate(
                 context,
                 AppRouterKeys.receipt,

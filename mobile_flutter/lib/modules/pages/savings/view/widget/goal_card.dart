@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:phosphor_flutter/phosphor_flutter.dart';
 
 import '../../../../../config/router/app_router_key.dart';
 import '../../../../../core/components/amount_text.dart';
@@ -32,7 +33,10 @@ class GoalCard extends StatelessWidget {
           children: [
             Row(
               children: [
-                const Icon(Icons.flag, color: AppColors.secondary),
+                const Icon(
+                  PhosphorIconsRegular.flag,
+                  color: AppColors.secondary,
+                ),
                 const SizedBox(width: 8),
                 Expanded(
                   child: Text(
@@ -81,7 +85,11 @@ class GoalCard extends StatelessWidget {
               const SizedBox(height: 6),
               Row(
                 children: [
-                  Icon(Icons.event, size: 16, color: palette.muted),
+                  Icon(
+                    PhosphorIconsRegular.calendarBlank,
+                    size: 16,
+                    color: palette.muted,
+                  ),
                   const SizedBox(width: 4),
                   Text(fullDate(context, goal.deadline!), style: muted),
                   if (perMonth != null) ...[

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:phosphor_flutter/phosphor_flutter.dart';
 
 import '../constants/app_strings.dart';
 import '../funcations/format.dart';
@@ -21,7 +22,7 @@ class MonthSwitcher extends StatelessWidget {
         IconButton(
           tooltip: AppStrings.previousMonth.trans,
           onPressed: () => onShift(-1),
-          icon: const Icon(Icons.chevron_left),
+          icon: const Icon(PhosphorIconsRegular.caretLeft),
         ),
         Text(
           monthLabel(context, month),
@@ -30,7 +31,7 @@ class MonthSwitcher extends StatelessWidget {
         IconButton(
           tooltip: AppStrings.nextMonth.trans,
           onPressed: isCurrent ? null : () => onShift(1),
-          icon: const Icon(Icons.chevron_right),
+          icon: const Icon(PhosphorIconsRegular.caretRight),
         ),
       ],
     );

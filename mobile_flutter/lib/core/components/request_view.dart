@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:phosphor_flutter/phosphor_flutter.dart';
 
 import '../constants/app_colors.dart';
 import '../constants/app_enum.dart';
@@ -36,7 +37,11 @@ class RequestView extends StatelessWidget {
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
-                Icon(Icons.cloud_off, color: context.palette.muted, size: 48),
+                Icon(
+                  PhosphorIconsRegular.cloudSlash,
+                  color: context.palette.muted,
+                  size: 48,
+                ),
                 const SizedBox(height: 8),
                 Text(errorMessage.trans, textAlign: TextAlign.center),
                 if (onRetry != null)

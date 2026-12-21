@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:phosphor_flutter/phosphor_flutter.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../core/components/confirm_dialog.dart';
@@ -35,7 +36,7 @@ class AppVersionsScreen extends StatelessWidget {
           appBar: AppBar(title: Text(AppStrings.appVersions.trans)),
           floatingActionButton: FloatingActionButton.extended(
             onPressed: () => showVersionDialog(context),
-            icon: const Icon(Icons.add),
+            icon: const Icon(PhosphorIconsRegular.plus),
             label: Text(AppStrings.newVersion.trans),
           ),
           body: RequestView(
@@ -121,7 +122,10 @@ class _VersionTile extends StatelessWidget {
           ),
           IconButton(
             tooltip: AppStrings.delete.trans,
-            icon: const Icon(Icons.delete_outline, color: AppColors.danger),
+            icon: const Icon(
+              PhosphorIconsRegular.trash,
+              color: AppColors.danger,
+            ),
             onPressed: () async {
               final ok = await confirmDelete(
                 context,

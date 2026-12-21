@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:phosphor_flutter/phosphor_flutter.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../core/components/amount_text.dart';
@@ -33,7 +34,7 @@ class SavingsScreen extends StatelessWidget {
             // Tabs live together in an IndexedStack, so FAB hero tags would clash.
             heroTag: null,
             onPressed: () => showGoalDialog(context),
-            icon: const Icon(Icons.flag),
+            icon: const Icon(PhosphorIconsRegular.flag),
             label: Text(AppStrings.newGoal.trans),
           ),
           body: RefreshIndicator(

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:phosphor_flutter/phosphor_flutter.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../core/components/responsive_row_column.dart';
@@ -31,7 +32,7 @@ class LockView extends StatelessWidget {
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
                     const Icon(
-                      Icons.lock_rounded,
+                      PhosphorIconsRegular.lock,
                       size: 72,
                       color: Colors.white,
                     ),
@@ -69,7 +70,7 @@ class LockView extends StatelessWidget {
                       onPressed: () => context.read<AppLockBloc>().add(
                         const AppLockUnlockRequested(),
                       ),
-                      icon: const Icon(Icons.fingerprint),
+                      icon: const Icon(PhosphorIconsRegular.fingerprint),
                       label: Text(AppStrings.unlock.trans),
                     ),
                     TextButton(

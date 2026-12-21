@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:phosphor_flutter/phosphor_flutter.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../config/router/app_router_key.dart';
@@ -26,10 +27,10 @@ class AdminCard extends StatelessWidget {
         SectionCard(
           padding: EdgeInsets.zero,
           child: ListTile(
-            leading: const Icon(Icons.system_update_alt_rounded),
+            leading: const Icon(PhosphorIconsRegular.downloadSimple),
             title: Text(AppStrings.appVersions.trans),
             subtitle: Text(AppStrings.appVersionsSubtitle.trans),
-            trailing: const Icon(Icons.chevron_right),
+            trailing: const Icon(PhosphorIconsRegular.caretRight),
             onTap: () =>
                 RouterHandler.navigate(context, AppRouterKeys.appVersions),
           ),

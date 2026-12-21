@@ -15,8 +15,10 @@ class SignUpBloc extends Bloc<SignUpEvent, SignUpState> {
   SignUpBloc(this._auth) : super(const SignUpState()) {
     on<SignUpObscureToggled>(
       (event, emit) => emit(state.copyWith(obscure: !state.obscure)),
-    );    on<SignUpObscureConfirmToggled>(
-      (event, emit) => emit(state.copyWith(confirmObscure: !state.confirmObscure)),
+    );
+    on<SignUpObscureConfirmToggled>(
+      (event, emit) =>
+          emit(state.copyWith(confirmObscure: !state.confirmObscure)),
     );
     on<SignUpSubmitted>(_onSubmit);
     on<SignUpNoticeConsumed>((event, emit) => emit(state.copyWith(notice: '')));

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:phosphor_flutter/phosphor_flutter.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../config/app_controller/app_controller_bloc.dart';
@@ -40,7 +41,9 @@ class DashboardScreen extends StatelessWidget {
             onPressed: () => context.read<AppControllerBloc>().add(
               AppHideAmountsChanged(!hidden),
             ),
-            icon: Icon(hidden ? Icons.visibility_off : Icons.visibility),
+            icon: Icon(
+              hidden ? PhosphorIconsRegular.eyeSlash : PhosphorIconsRegular.eye,
+            ),
           ),
         ],
       ),
@@ -48,7 +51,7 @@ class DashboardScreen extends StatelessWidget {
         // Tabs live together in an IndexedStack, so FAB hero tags would clash.
         heroTag: null,
         onPressed: () => showExpenseFormSheet(context),
-        icon: const Icon(Icons.add),
+        icon: const Icon(PhosphorIconsRegular.plus),
         label: Text(AppStrings.expense.trans),
       ),
       body: BlocBuilder<DashboardBloc, DashboardState>(
@@ -66,7 +69,7 @@ class DashboardScreen extends StatelessWidget {
                   children: [
                     Expanded(
                       child: StatTile(
-                        icon: Icons.savings,
+                        icon: PhosphorIconsRegular.piggyBank,
                         color: AppColors.success,
                         label: AppStrings.totalSavings.trans,
                         value: state.totalSaved,
@@ -75,7 +78,7 @@ class DashboardScreen extends StatelessWidget {
                     const SizedBox(width: 12),
                     Expanded(
                       child: StatTile(
-                        icon: Icons.trending_up,
+                        icon: PhosphorIconsRegular.trendUp,
                         color: AppColors.secondary,
                         label: AppStrings.savedThisMonth.trans,
                         value: state.savedThisMonth,

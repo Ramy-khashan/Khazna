@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:phosphor_flutter/phosphor_flutter.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../core/components/app_button.dart';
@@ -33,14 +34,14 @@ class ForgetPasswordScreen extends StatelessWidget {
             body: AuthLayout(
               formKey: bloc.formKey,
               header: const AuthHeader(
-                icon: Icons.lock_reset_rounded,
+                icon: PhosphorIconsRegular.lockKey,
                 subtitle: AppStrings.forgotPassword,
               ),
               children: [
                 AppTextField(
                   controller: bloc.emailController,
                   label: AppStrings.email.trans,
-                  prefixIcon: Icons.email_outlined,
+                  prefixIcon: PhosphorIconsRegular.envelopeSimple,
                   keyboardType: TextInputType.emailAddress,
                   autofillHints: const [AutofillHints.email],
                   autofocus: true,
